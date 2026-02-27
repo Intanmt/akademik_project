@@ -1,0 +1,84 @@
+{% load django_bootstrap5 %}
+{% bootstrap_css %}
+{% bootstrap_javascript %}
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>BERANDA</title>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Sistem Informasi Akademik</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="/beranda">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="/mahasiswa">Mahasiswa</a></li>
+        <li class="nav-item"><a class="nav-link" href="/dosen">Dosen</a></li>
+        <li class="nav-item"><a class="nav-link" href="/mata_kuliah">Mata Kuliah</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>SELAMAT DATANG DI SISTEM INFORMASI AKADEMIK</h1>
+    <p class="lead">Platform digital terintegrasi untuk mahasiswa dan dosen</p>
+</section>
+
+<!-- Card Menu -->
+<div class="container mt-5">
+  <div class="row text-center">
+    <div class="col-md-4 mb-4">
+      <div class="card-custom h-100 shadow-sm bg-blue">
+        <div class="card-icon"><i class="bi bi-person-fill"></i></div>
+        <div class="card-body">
+          <h5 class="card-title">Mahasiswa</h5>
+          <p class="card-text">Lihat data mahasiswa, nilai, dan informasi akademik lainnya.</p>
+          <a href="/mahasiswa" class="btn btn-primary">Lihat Mahasiswa</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card-custom h-100 shadow-sm bg-purple">
+        <div class="card-icon"><i class="bi bi-person-badge"></i></div>
+        <div class="card-body">
+          <h5 class="card-title">Dosen</h5>
+          <p class="card-text">Informasi tentang dosen, jadwal mengajar, dan mata kuliah.</p>
+          <a href="/dosen" class="btn btn-primary">Lihat Dosen</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card-custom h-100 shadow-sm bg-teal">
+        <div class="card-icon"><i class="bi bi-book-fill"></i></div>
+        <div class="card-body">
+          <h5 class="card-title">Mata Kuliah</h5>
+          <p class="card-text">Lihat daftar mata kuliah dan silabus yang tersedia.</p>
+          <a href="/mata_kuliah" class="btn btn-primary">Lihat Mata Kuliah</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <small>&copy; 2025 Sistem Informasi Akademik. All rights reserved.</small>
+</footer>
+
+</body>
+</html>
